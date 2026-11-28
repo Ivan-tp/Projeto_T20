@@ -21,7 +21,7 @@ function Home() {
                 </div>
 
                 <div className="nav-login">
-                    <button id="btn-login">Login</button>
+                    <button id="btn-login" onClick={() => navigate('/login')}>Login</button>
                     <button id="btn-cadastro" onClick={() => navigate('/cadastro')}>Cadastro</button>
                 </div>
             </nav>

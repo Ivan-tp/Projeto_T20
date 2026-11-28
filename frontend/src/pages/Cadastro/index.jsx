@@ -13,7 +13,11 @@ function Cadastro() {
     ]
 
     return (
-        <FormAcesso title="Login" fields={fields}/>
+        <FormAcesso 
+            title="Cadastro" 
+            fields={fields} 
+            buttonText="Cadastrar" 
+        />
     )
 }
 

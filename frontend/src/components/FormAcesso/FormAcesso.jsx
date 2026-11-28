@@ -1,6 +1,6 @@
 import './styles.css'
 
-function FormAcesso({title, fields}) {
+function FormAcesso({title, fields, buttonText}) {
     return (
         <div className="container">
             <fieldset>
@@ -15,7 +15,7 @@ function FormAcesso({title, fields}) {
                         ))}
                     </div>
 
-                    <button type="submit">Cadastrar</button>
+                    <button type="submit">{buttonText}</button>
                 </form>
             </fieldset>
         </div>
