@@ -1,6 +1,9 @@
 import './styles.css'
+import { useNavigate } from 'react-router-dom';
 
 function Home() {
+    const navigate = useNavigate()
+
     return (
         <header>
             <nav>
@@ -19,7 +22,7 @@ function Home() {
 
                 <div className="nav-login">
                     <button id="btn-login">Login</button>
-                    <button id="btn-criar-conta">Criar conta</button>
+                    <button id="btn-cadastro" onClick={() => navigate('/cadastro')}>Cadastro</button>
                 </div>
             </nav>
         </header>
